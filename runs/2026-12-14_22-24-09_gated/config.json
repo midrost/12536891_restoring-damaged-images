@@ -1,0 +1,21 @@
+{
+  "output_directory": "runs/2026-12-14_22-24-09_gated",
+  "data_directory": "data",
+  "nvidia_mask_directory": "data/mask/testing_mask_dataset",
+  "image_limit": null,
+  "validation_image_count": 80,
+  "crop_size": 256,
+  "batch_size": 16,
+  "samples_per_image": 10,
+  "max_epochs": 90,
+  "max_hours": 8.0,
+  "learning_rate": 0.0003,
+  "learning_rate_schedule": "cosine",
+  "perceptual_loss_weight": 0.0,
+  "base_channels": 64,
+  "architecture": "gated",
+  "worker_count": 8,
+  "seed": 0,
+  "device": "cuda",
+  "resume": true
+}

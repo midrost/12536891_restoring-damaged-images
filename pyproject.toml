@@ -1,0 +1,49 @@
+[project]
+name = "12536891_restoring-damaged-images"
+version = "0.1.0"
+requires-python = "==3.14.*"
+dependencies = [
+    "lpips>=0.1.4",
+    "numpy>=2.5.5",
+    "opencv-contrib-python-headless>=5.1.0.95",
+    "pillow>=13.0.0",
+    "scikit-image>=0.26.0",
+    "torch>=2.13.0",
+    "torchvision>=0.28.0",
+    "tqdm>=4.70.1",
+    "triton-rocm>=3.7.1",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-rocm" }
+torchvision = { index = "pytorch-rocm" }
+triton-rocm = { index = "pytorch-rocm" }
+
+[[tool.uv.index]]
+name = "pytorch-rocm"
+url = "https://download.pytorch.org/whl/rocm7.1"
+explicit = true
+
+[build-system]
+requires = ["uv_build>=0.13,<0.14"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "matplotlib>=3.11.2",
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
+
+[tool.uv.build-backend]
+module-name = "restoration"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "UP", "B"]

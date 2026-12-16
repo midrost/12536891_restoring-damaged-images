@@ -1,0 +1,55 @@
+### mean over all samples
+
+| method | psnr_hole | ssim_hole | lpips_hole | psnr_full | ssim_full | lpips_full |
+|---|---|---|---|---|---|---|
+| telea_radius5 | 22.072 | 0.590 | 0.307 | 29.266 | 0.878 | 0.150 |
+| navier_stokes_radius10 | 22.448 | 0.599 | 0.304 | 29.642 | 0.881 | 0.148 |
+| baseline_l1 | **23.458** | **0.642** | **0.280** | **30.666** | **0.893** | **0.136** |
+
+### psnr_hole
+
+| method | synthetic_light | synthetic_medium | synthetic_heavy | synthetic_extreme | nvidia_bucket0 | nvidia_bucket1 | nvidia_bucket2 | nvidia_bucket3 | nvidia_bucket4 | nvidia_bucket5 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| telea_radius5 | 24.003 | 22.526 | 21.866 | 20.406 | 24.151 | 24.466 | 21.484 | 21.272 | 20.778 | 19.772 |
+| navier_stokes_radius10 | 24.794 | 23.167 | 22.226 | 20.838 | 24.468 | 24.896 | 21.803 | 21.370 | 20.876 | 20.038 |
+| baseline_l1 | **25.414** | **23.954** | **23.370** | **21.932** | **25.047** | **25.679** | **23.175** | **22.832** | **22.095** | **21.084** |
+
+### ssim_hole
+
+| method | synthetic_light | synthetic_medium | synthetic_heavy | synthetic_extreme | nvidia_bucket0 | nvidia_bucket1 | nvidia_bucket2 | nvidia_bucket3 | nvidia_bucket4 | nvidia_bucket5 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| telea_radius5 | 0.655 | 0.598 | 0.605 | 0.563 | 0.672 | 0.652 | 0.571 | 0.558 | 0.525 | 0.502 |
+| navier_stokes_radius10 | 0.668 | 0.607 | 0.615 | 0.574 | 0.683 | 0.660 | 0.579 | 0.565 | 0.530 | 0.508 |
+| baseline_l1 | **0.706** | **0.649** | **0.650** | **0.611** | **0.725** | **0.701** | **0.633** | **0.619** | **0.577** | **0.550** |
+
+### lpips_hole
+
+| method | synthetic_light | synthetic_medium | synthetic_heavy | synthetic_extreme | nvidia_bucket0 | nvidia_bucket1 | nvidia_bucket2 | nvidia_bucket3 | nvidia_bucket4 | nvidia_bucket5 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| telea_radius5 | 0.170 | 0.266 | 0.295 | 0.349 | 0.139 | 0.227 | 0.305 | 0.377 | 0.430 | 0.516 |
+| navier_stokes_radius10 | 0.165 | 0.265 | 0.292 | 0.344 | 0.137 | 0.223 | 0.301 | 0.372 | 0.426 | 0.514 |
+| baseline_l1 | **0.153** | **0.241** | **0.271** | **0.320** | **0.117** | **0.202** | **0.267** | **0.340** | **0.400** | **0.494** |
+
+### psnr_full
+
+| method | synthetic_light | synthetic_medium | synthetic_heavy | synthetic_extreme | nvidia_bucket0 | nvidia_bucket1 | nvidia_bucket2 | nvidia_bucket3 | nvidia_bucket4 | nvidia_bucket5 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| telea_radius5 | 38.170 | 31.969 | 27.998 | 24.255 | 36.729 | 32.910 | 27.748 | 26.009 | 24.424 | 22.452 |
+| navier_stokes_radius10 | 38.962 | 32.610 | 28.358 | 24.687 | 37.047 | 33.339 | 28.067 | 26.107 | 24.522 | 22.719 |
+| baseline_l1 | **39.581** | **33.397** | **29.502** | **25.781** | **37.762** | **34.123** | **29.439** | **27.570** | **25.742** | **23.765** |
+
+### ssim_full
+
+| method | synthetic_light | synthetic_medium | synthetic_heavy | synthetic_extreme | nvidia_bucket0 | nvidia_bucket1 | nvidia_bucket2 | nvidia_bucket3 | nvidia_bucket4 | nvidia_bucket5 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| telea_radius5 | 0.983 | 0.948 | 0.891 | 0.803 | 0.976 | 0.942 | 0.887 | 0.841 | 0.784 | 0.723 |
+| navier_stokes_radius10 | 0.984 | 0.950 | 0.895 | 0.810 | 0.977 | 0.945 | 0.891 | 0.844 | 0.788 | 0.727 |
+| baseline_l1 | **0.986** | **0.956** | **0.904** | **0.826** | **0.980** | **0.951** | **0.904** | **0.863** | **0.809** | **0.751** |
+
+### lpips_full
+
+| method | synthetic_light | synthetic_medium | synthetic_heavy | synthetic_extreme | nvidia_bucket0 | nvidia_bucket1 | nvidia_bucket2 | nvidia_bucket3 | nvidia_bucket4 | nvidia_bucket5 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| telea_radius5 | 0.017 | 0.058 | 0.126 | 0.221 | 0.027 | 0.072 | 0.138 | 0.211 | 0.277 | 0.358 |
+| navier_stokes_radius10 | 0.016 | 0.057 | 0.123 | 0.216 | 0.026 | 0.070 | 0.136 | 0.209 | 0.274 | 0.357 |
+| baseline_l1 | **0.014** | **0.050** | **0.112** | **0.198** | **0.022** | **0.062** | **0.118** | **0.188** | **0.255** | **0.339** |

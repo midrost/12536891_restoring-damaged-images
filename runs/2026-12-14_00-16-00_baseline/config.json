@@ -1,0 +1,18 @@
+{
+  "data_directory": "data",
+  "nvidia_mask_directory": "data/mask/testing_mask_dataset",
+  "output_directory": "runs/baseline",
+  "image_limit": null,
+  "validation_image_count": 80,
+  "crop_size": 256,
+  "batch_size": 16,
+  "samples_per_image": 10,
+  "max_epochs": 1000,
+  "max_hours": 6.0,
+  "learning_rate": 0.0002,
+  "base_channels": 64,
+  "worker_count": 8,
+  "seed": 0,
+  "device": "cuda",
+  "resume": false
+}

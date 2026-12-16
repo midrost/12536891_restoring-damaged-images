@@ -1,0 +1,20 @@
+{
+  "output_directory": "runs/2026-12-14_18-30-53_cosine_perceptual",
+  "data_directory": "data",
+  "nvidia_mask_directory": "data/mask/testing_mask_dataset",
+  "image_limit": null,
+  "validation_image_count": 80,
+  "crop_size": 256,
+  "batch_size": 16,
+  "samples_per_image": 10,
+  "max_epochs": 50,
+  "max_hours": null,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "cosine",
+  "perceptual_loss_weight": 0.5,
+  "base_channels": 64,
+  "worker_count": 8,
+  "seed": 0,
+  "device": "cuda",
+  "resume": false
+}
