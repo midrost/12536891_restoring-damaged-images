@@ -146,6 +146,8 @@ The mask-aware network uses gated convolutions and not partial convolutions from
 | Training and fine-tuning (three networks, baselines, evaluation) | 16 | ~40 initial + ~18 reruns |
 | Searching for a PatchMatch implementation | not planned | about 2 |
 
+![...](docs/figures/restoration.png)
+
 **Tests and code quality.** The tests (`uv run pytest`, 177 tests) cover the damage masks, the splits and the NVIDIA mask loading, the dataset (pre-processing), the metrics and losses, the classical methods, the model including the gated layers, the evaluation, and the prediction output (post-processing). There is also a test that trains a tiny network for a few steps on the CPU on a handful of images. The code is formatted and checked with ruff, and the weights are not in the repository, they are too large for git and will be published as a GitHub release for the demo.
 
 **AI usage in this assignment.** I used Claude (Claude Code) for the final form of the implementation. It helped me polish the final code and to make the scripts that run, train and evaluate the network (automation). With that being said, I implemented everything myself at the start and only started using Claude more heavily when the deadline started to approach. All results and decisions and inherently mine. All training and evaluation were also ran by myself and always under my supervision. In those cases Claude was only used to sift through the log data and to help me find anomalies faster.
